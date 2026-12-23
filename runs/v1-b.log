@@ -1,0 +1,21 @@
+run v1-b | sentry: True
+OK  fly-hackmas          29.8s calls= 3 tools= 3 err=0 in=  11329 (cached 7425) out=  524 $0.0433 off by 0 s
+OK  sglang-hackathon     23.8s calls= 3 tools= 3 err=0 in=  16143 (cached 7340) out=  591 $0.0838 off by 0 s
+BAD klaviyo-winter       17.1s calls= 2 tools= 1 err=0 in=   5313 (cached 3380) out=  443 $0.0251 off by 1209600 s
+OK  virtax-holiday       12.8s calls= 2 tools= 1 err=0 in=   5589 (cached 3373) out=  212 $0.0228 off by 0 s
+OK  graft-hacks          13.1s calls= 2 tools= 1 err=0 in=   5826 (cached 3396) out=  390 $0.0280 off by 0 s
+OK  dev-openclaw         10.4s calls= 2 tools= 1 err=0 in=  10210 (cached 3388) out=  220 $0.0598 off by 0 s
+OK  dev-presage           8.8s calls= 2 tools= 1 err=0 in=   9344 (cached 3384) out=  273 $0.0539 off by 0 s
+OK  dev-sentry           11.2s calls= 2 tools= 1 err=0 in=   7984 (cached 3386) out=  264 $0.0429 off by 0 s
+OK  dev-frontend-jul     11.1s calls= 2 tools= 1 err=0 in=   8672 (cached 3384) out=  264 $0.0484 off by 0 s
+OK  dev-newyear-2025     11.7s calls= 2 tools= 1 err=0 in=   6819 (cached 3370) out=  338 $0.0351 off by 0 s
+OK  dev-weekend-sep      15.9s calls= 2 tools= 1 err=0 in=   8047 (cached 3387) out=  222 $0.0425 off by 0 s
+OK  dev-algolia          15.1s calls= 2 tools= 1 err=0 in=   8623 (cached 3386) out=  247 $0.0476 off by 0 s
+OK  dev-hacktober-w4     58.9s calls= 7 tools=12 err=0 in= 366901 (cached 246268) out= 1936 $1.0531 off by 0 s
+OK  drivendata-aissp      6.9s calls= 2 tools= 1 err=0 in=   9940 (cached 3403) out=  260 $0.0583 off by 0 s
+OK  itch-12-seconds      11.1s calls= 3 tools= 3 err=0 in=  31604 (cached 15204) out=  594 $0.1462 status ok
+OK  itch-4-page-comic    12.8s calls= 3 tools= 2 err=0 in=  17887 (cached 7193) out=  360 $0.0943 status ok
+OK  devpost-twilio       22.6s calls= 3 tools= 2 err=0 in=  19275 (cached 11874) out=  487 $0.0714 off by 0 s
+OK  devpost-students     13.7s calls= 2 tools= 3 err=2 in=   6060 (cached 3385) out=  436 $0.0309 off by 0 s
+OK  wevity-112768        11.4s calls= 2 tools= 1 err=0 in=   4944 (cached 3424) out=  222 $0.0174 date ok
+OK  wevity-113010        12.9s calls= 3 tools= 2 err=0 in=  28977 (cached 5643) out=  352 $0.1950 date ok
