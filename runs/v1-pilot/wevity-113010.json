@@ -1,0 +1,112 @@
+{
+ "page": "wevity-113010",
+ "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+ "version": "v1",
+ "run": "v1-pilot",
+ "trace_id": "6ed67c300aed4cc9bf8a5db06bf8fa50",
+ "correct": true,
+ "detail": "date ok",
+ "seconds": 13.5,
+ "sdk_cost_usd": 0.1973447,
+ "sdk_error": false,
+ "calls": 3,
+ "input": 28969,
+ "cache_read": 5328,
+ "cache_write": 23635,
+ "output": 352,
+ "tools": 2,
+ "tool_errors": 0,
+ "answer": {
+  "status": "date_only",
+  "deadline_kst": null,
+  "source_text": "접수기간 2026-12-21 ~ 2027-01-20",
+  "note": "The application period ends on 2027-01-20, with no clock time or time zone given; the listing reads as a language-course promotion rather than a contest."
+ },
+ "reply": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"접수기간 2026-12-21 ~ 2027-01-20\", \"note\": \"The application period ends on 2027-01-20, with no clock time or time zone given; the listing reads as a language-course promotion rather than a contest.\"}",
+ "log": [
+  {
+   "t": 3.41,
+   "kind": "chat",
+   "secs": 3.41,
+   "ttft": 3.03,
+   "input": 1905,
+   "cache_read": 1210,
+   "cache_write": 693,
+   "output": 92,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_018pATLyVvBEpjGMwCiSN6sM",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010"
+     }
+    }
+   ]
+  },
+  {
+   "t": 9.0,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010"
+   },
+   "secs": 5.582,
+   "chars": 282,
+   "error": null,
+   "head": "Contents of https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010:\n외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비\n\nTOEIC / HSK / JLPT / DELE\n\n내 학습 스타일에 맞춘 외국어,\n\n영어 · 중국어 · 일본어 · 스페인어까지 자격증 완벽 대비!\n\n[![](/upload/contest/20261220214856_415039c1.jpg)](https://vo.la/qxM67hr)"
+  },
+  {
+   "t": 10.9,
+   "kind": "chat",
+   "secs": 1.9,
+   "ttft": 1.5,
+   "input": 2217,
+   "cache_read": 1903,
+   "cache_write": 312,
+   "output": 160,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_017A6dc9CU83AHHfVGibn9qY",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+      "raw": true,
+      "max_length": 60000
+     }
+    }
+   ]
+  },
+  {
+   "t": 10.91,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+    "raw": true,
+    "max_length": 60000
+   },
+   "secs": 0.002,
+   "chars": 44064,
+   "error": null,
+   "head": "Contents of https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010:\n<!doctype html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta charset=\"utf-8\">\r\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n<meta property=\"og:title\" content=\"외국어 자격증 취득하고 취업·진학 경쟁력 높이자! 대교랭귀지스퀘어 외국어 자격증 준비\" id=\"og_title\"/>\r …[43764 more chars]"
+  },
+  {
+   "t": 12.65,
+   "kind": "chat",
+   "secs": 1.74,
+   "ttft": 1.74,
+   "input": 24847,
+   "cache_read": 2215,
+   "cache_write": 22630,
+   "output": 100,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"접수기간 2026-12-21 ~ 2027-01-20\", \"note\": \"The application period ends on 2027-01-20, with no clock time or time zone given; the listing reads as a language-course promotion rather than a contest.\"}"
+    }
+   ]
+  }
+ ]
+}

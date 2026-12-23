@@ -1,0 +1,162 @@
+[
+ {
+  "id": "fly-hackmas",
+  "url": "https://fly.io/hackmas",
+  "status": 200,
+  "bytes": 113622,
+  "sha256": "bbe38ec33ca96fbaa9dbf309b11924f9e166a7be30ed1284422ad44d8babcdd6",
+  "fetched_utc": "2026-12-23T09:51:20Z"
+ },
+ {
+  "id": "sglang-hackathon",
+  "url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules",
+  "status": 200,
+  "bytes": 76275,
+  "sha256": "e6497e8301cca97cf43b663257ecef44975ae752944c0073ea3efa0232639500",
+  "fetched_utc": "2026-12-23T09:51:22Z"
+ },
+ {
+  "id": "klaviyo-winter",
+  "url": "https://winter-hackathon.klaviyo.com/",
+  "status": 200,
+  "bytes": 62614,
+  "sha256": "b081a012f1a20fbc9adc6a1a11fe60766d00b409999d098ad47eef8ff3dfec6a",
+  "fetched_utc": "2026-12-23T09:51:23Z"
+ },
+ {
+  "id": "virtax-holiday",
+  "url": "https://virtax.dev/hackathon/",
+  "status": 200,
+  "bytes": 241195,
+  "sha256": "686c14aefc17f5c6b46f28fa7c2b802e045bd7a2b76b93bdc07e0a3f7f333279",
+  "fetched_utc": "2026-12-23T09:51:25Z"
+ },
+ {
+  "id": "graft-hacks",
+  "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+  "status": 200,
+  "bytes": 323814,
+  "sha256": "859d18324ec69d60f438ab181c8d1b1822353a0a57f7a07420372239062423ec",
+  "fetched_utc": "2026-12-23T09:51:27Z"
+ },
+ {
+  "id": "dev-openclaw",
+  "url": "https://dev.to/challenges/openclaw-2026-12-16",
+  "status": 200,
+  "bytes": 102182,
+  "sha256": "e56a390631c1a300fdcbe8f04a1da4c2338ba726242996b9636eb00cb6fa24e8",
+  "fetched_utc": "2026-12-23T09:51:28Z"
+ },
+ {
+  "id": "dev-presage",
+  "url": "https://dev.to/challenges/presage-2026-12-09",
+  "status": 200,
+  "bytes": 100205,
+  "sha256": "51eca14c3c42302eb60817562e17e79640794708e7f8583b4983c86222622331",
+  "fetched_utc": "2026-12-23T09:51:29Z"
+ },
+ {
+  "id": "dev-sentry",
+  "url": "https://dev.to/challenges/sentry-2026-12-02",
+  "status": 200,
+  "bytes": 94218,
+  "sha256": "dc4cfe603b2eb7e93f3f7c03de1e1fbd198bfce696c726faa14e50a18cf4f54b",
+  "fetched_utc": "2026-12-23T09:51:30Z"
+ },
+ {
+  "id": "dev-frontend-jul",
+  "url": "https://dev.to/challenges/frontend-2026-07-29",
+  "status": 200,
+  "bytes": 97755,
+  "sha256": "5e09c053e87a4a0d9d86248580cee1b5c2850c70704632d3bf78dd43d0246ad4",
+  "fetched_utc": "2026-12-23T09:51:31Z"
+ },
+ {
+  "id": "dev-newyear-2025",
+  "url": "https://dev.to/challenges/newyear",
+  "status": 200,
+  "bytes": 92178,
+  "sha256": "8b7d2ecf67554b725a76ff91b4f9fdbe8510777ea6b20f304bab273a4e4bc819",
+  "fetched_utc": "2026-12-23T09:51:32Z"
+ },
+ {
+  "id": "dev-weekend-sep",
+  "url": "https://dev.to/challenges/weekend-2026-09-03",
+  "status": 200,
+  "bytes": 100150,
+  "sha256": "c4ab47cf59b5389c53d93d99df1a797142c8339d266734a635282f2b6a5520c8",
+  "fetched_utc": "2026-12-23T09:51:33Z"
+ },
+ {
+  "id": "dev-algolia",
+  "url": "https://dev.to/challenges/algolia-2026-01-07",
+  "status": 200,
+  "bytes": 99822,
+  "sha256": "d180e2b9e5fa2e305d2f0ad4f6c90ee0647c9de0c868dc9689529cb5ca79c847",
+  "fetched_utc": "2026-12-23T09:51:34Z"
+ },
+ {
+  "id": "dev-hacktober-w4",
+  "url": "https://dev.to/challenges/hacktoberfest-week4-2026-10-26",
+  "status": 200,
+  "bytes": 400993,
+  "sha256": "01e60e71d9c6817642b089acb38044553169e38ae27bca79ff2a3137da42a759",
+  "fetched_utc": "2026-12-23T09:51:35Z"
+ },
+ {
+  "id": "drivendata-aissp",
+  "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+  "status": 200,
+  "bytes": 113260,
+  "sha256": "20ddb041a5f2162bfb98332eaecf72deecb029c891b7a9a8ce6c83d66367d54e",
+  "fetched_utc": "2026-12-23T09:51:37Z"
+ },
+ {
+  "id": "itch-12-seconds",
+  "url": "https://itch.io/jam/12-seconds-of-christmas",
+  "status": 200,
+  "bytes": 33592,
+  "sha256": "bc4a9735cc4cd77df9e73f059cb22d78d8e22b21dc2d40cbef6a39d1e0b6dcb7",
+  "fetched_utc": "2026-12-23T09:51:38Z"
+ },
+ {
+  "id": "itch-4-page-comic",
+  "url": "https://itch.io/jam/4-page-comic-jam-2027",
+  "status": 200,
+  "bytes": 19167,
+  "sha256": "b511ea0f1e9f1132ebf8224a4c8f0efaf1beda779f07e874495d9a3be7d7263f",
+  "fetched_utc": "2026-12-23T09:51:39Z"
+ },
+ {
+  "id": "devpost-twilio",
+  "url": "https://twilio.devpost.com/rules",
+  "status": 200,
+  "bytes": 156919,
+  "sha256": "aee464818bc30ceb5f3ef72271c0b8fcc14c9f7038c140587a499e540bb70b25",
+  "fetched_utc": "2026-12-23T09:51:41Z"
+ },
+ {
+  "id": "devpost-students",
+  "url": "https://students-in-ai-build-challenge.devpost.com/",
+  "status": 200,
+  "bytes": 152949,
+  "sha256": "865da965596696113c9614ae37c770b0e08c13265b37bac6ae58e174e018a4fb",
+  "fetched_utc": "2026-12-23T09:51:43Z"
+ },
+ {
+  "id": "wevity-112768",
+  "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+  "status": 200,
+  "bytes": 50221,
+  "sha256": "eae4769a6a495e91a5f44dcf43f9cb5fe3c79742dc0c99f248a16841aa1bbe64",
+  "fetched_utc": "2026-12-23T09:51:45Z"
+ },
+ {
+  "id": "wevity-113010",
+  "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+  "status": 200,
+  "bytes": 48829,
+  "sha256": "38f767a0ecb7eaafd18944ad7121acede54445848689de81d7cd65707b5958dd",
+  "fetched_utc": "2026-12-23T09:51:46Z"
+ }
+]

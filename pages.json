@@ -1,0 +1,22 @@
+[
+ {"id":"fly-hackmas","url":"https://fly.io/hackmas"},
+ {"id":"sglang-hackathon","url":"https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules"},
+ {"id":"klaviyo-winter","url":"https://winter-hackathon.klaviyo.com/"},
+ {"id":"virtax-holiday","url":"https://virtax.dev/hackathon/"},
+ {"id":"graft-hacks","url":"https://spaces.geekroom.co.in/hackathons/graft-hacks"},
+ {"id":"dev-openclaw","url":"https://dev.to/challenges/openclaw-2026-12-16"},
+ {"id":"dev-presage","url":"https://dev.to/challenges/presage-2026-12-09"},
+ {"id":"dev-sentry","url":"https://dev.to/challenges/sentry-2026-12-02"},
+ {"id":"dev-frontend-jul","url":"https://dev.to/challenges/frontend-2026-07-29"},
+ {"id":"dev-newyear-2025","url":"https://dev.to/challenges/newyear"},
+ {"id":"dev-weekend-sep","url":"https://dev.to/challenges/weekend-2026-09-03"},
+ {"id":"dev-algolia","url":"https://dev.to/challenges/algolia-2026-01-07"},
+ {"id":"dev-hacktober-w4","url":"https://dev.to/challenges/hacktoberfest-week4-2026-10-26"},
+ {"id":"drivendata-aissp","url":"https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"},
+ {"id":"itch-12-seconds","url":"https://itch.io/jam/12-seconds-of-christmas"},
+ {"id":"itch-4-page-comic","url":"https://itch.io/jam/4-page-comic-jam-2027"},
+ {"id":"devpost-twilio","url":"https://twilio.devpost.com/rules"},
+ {"id":"devpost-students","url":"https://students-in-ai-build-challenge.devpost.com/"},
+ {"id":"wevity-112768","url":"https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768"},
+ {"id":"wevity-113010","url":"https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010"}
+]

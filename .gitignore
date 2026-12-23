@@ -1,0 +1,5 @@
+corpus/
+runs/raw/
+.env
+__pycache__/
+*.pyc

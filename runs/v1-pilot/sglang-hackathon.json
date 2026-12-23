@@ -1,0 +1,78 @@
+{
+ "page": "sglang-hackathon",
+ "url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules",
+ "version": "v1",
+ "run": "v1-pilot",
+ "trace_id": "9b74ed0f06a0434bae0594710e8f057a",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 17.9,
+ "sdk_cost_usd": 0.0713515,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 10977,
+ "cache_read": 3106,
+ "cache_write": 7867,
+ "output": 382,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-01-16T01:00:00+09:00",
+  "source_text": "The submission deadline is 24:00 on Friday, January 15; late submissions are not accepted. / All times in these rules are in Beijing Time (UTC+8).",
+  "note": "24:00 on Jan 15 Beijing Time is 01:00 on Jan 16 in Korea; new entrants must also register and form a team by 2027-01-04 (no clock time given)."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-16T01:00:00+09:00\", \"source_text\": \"The submission deadline is 24:00 on Friday, January 15; late submissions are not accepted. / All times in these rules are in Beijing Time (UTC+8).\", \"note\": \"24:00 on Jan 15 Beijing Time is 01:00 on Jan 16 in Korea; new entrants must also register and form a team by 2027-01-04 (no clock time given).\"}",
+ "log": [
+  {
+   "t": 5.05,
+   "kind": "chat",
+   "secs": 5.05,
+   "ttft": 4.44,
+   "input": 1898,
+   "cache_read": 1210,
+   "cache_write": 686,
+   "output": 108,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01FAyCW2GhCSa4hAVPDBLsTx",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules",
+      "max_length": 20000
+     }
+    }
+   ]
+  },
+  {
+   "t": 14.51,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules",
+    "max_length": 20000
+   },
+   "secs": 9.444,
+   "chars": 20185,
+   "error": null,
+   "head": "Contents of https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules:\n# The \"Build on SGLang\" Hackathon · Complete Event Rules \\| zero-to-sglang\n\nCo-hosted by SGLang · Datawhale · AMD · ModelScope\n\n## Build on SGLang*Complete Event Rules*\n\nSchedule, registration and teams, compute, submis …[19885 more chars]"
+  },
+  {
+   "t": 17.16,
+   "kind": "chat",
+   "secs": 2.64,
+   "ttft": 1.31,
+   "input": 9079,
+   "cache_read": 1896,
+   "cache_write": 7181,
+   "output": 274,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-16T01:00:00+09:00\", \"source_text\": \"The submission deadline is 24:00 on Friday, January 15; late submissions are not accepted. / All times in these rules are in Beijing Time (UTC+8).\", \"note\": \"24:00 on Jan 15 Beijing Time is 01:00 on Jan 16 in Korea; new entrants must also register and form a team by 2027-01-04 (no clock time given).\"}"
+    }
+   ]
+  }
+ ]
+}
