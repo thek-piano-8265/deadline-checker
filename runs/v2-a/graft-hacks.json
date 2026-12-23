@@ -1,0 +1,82 @@
+{
+ "page": "graft-hacks",
+ "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+ "version": "v2",
+ "run": "v2-a",
+ "trace_id": "3eae7529fc50446e940e92c12dda2f61",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 4.5,
+ "sdk_cost_usd": 0.0160322,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 4130,
+ "cache_read": 2765,
+ "cache_write": 1361,
+ "output": 222,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "submit_by": "2027-01-31T23:59:00",
+  "zone": "IST",
+  "utc_offset": "+05:30",
+  "register_by": "2027-01-15T23:59:00",
+  "source_text": "submit your project by 31 January 2027, 11:59 PM IST.",
+  "note": "Registration closes earlier, on 15 January 2027 at 11:59 PM IST, the day the build phase starts.",
+  "quote_on_page": true,
+  "deadline_kst": "2027-02-01T03:29:00+09:00",
+  "warnings": []
+ },
+ "reply": "{\"status\": \"exact\", \"submit_by\": \"2027-01-31T23:59:00\", \"zone\": \"IST\", \"utc_offset\": \"+05:30\", \"register_by\": \"2027-01-15T23:59:00\", \"source_text\": \"submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"Registration closes earlier, on 15 January 2027 at 11:59 PM IST, the day the build phase starts.\"}",
+ "log": [
+  {
+   "t": 2.13,
+   "kind": "chat",
+   "secs": 2.13,
+   "ttft": 1.78,
+   "input": 1725,
+   "cache_read": 1042,
+   "cache_write": 681,
+   "output": 79,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01DDucjbiwBV1Lo1BW9sKRgs",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks"
+     }
+    }
+   ]
+  },
+  {
+   "t": 2.17,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks"
+   },
+   "secs": 0.034,
+   "chars": 1442,
+   "error": null,
+   "head": "333 lines on the page, 12 mention a date or a zone, 12 shown with the line before each:\n9: Geek Room×graftcode\n10: Registrations open/Global hackathon/Jan 15, 2027 – Feb 27, 2027\n204: Build phase\n205: Problem statements go live on 15 January and building starts. Submit your project by 31 January, 11 …[1142 more chars]"
+  },
+  {
+   "t": 3.65,
+   "kind": "chat",
+   "secs": 1.48,
+   "ttft": 1.47,
+   "input": 2405,
+   "cache_read": 1723,
+   "cache_write": 680,
+   "output": 143,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"submit_by\": \"2027-01-31T23:59:00\", \"zone\": \"IST\", \"utc_offset\": \"+05:30\", \"register_by\": \"2027-01-15T23:59:00\", \"source_text\": \"submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"Registration closes earlier, on 15 January 2027 at 11:59 PM IST, the day the build phase starts.\"}"
+    }
+   ]
+  }
+ ]
+}

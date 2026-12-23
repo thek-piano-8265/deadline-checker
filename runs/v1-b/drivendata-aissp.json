@@ -1,0 +1,78 @@
+{
+ "page": "drivendata-aissp",
+ "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+ "version": "v1",
+ "run": "v1-b",
+ "trace_id": "96e1df721ba94ebea3d88159db891552",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 6.9,
+ "sdk_cost_usd": 0.0582947,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 9940,
+ "cache_read": 3403,
+ "cache_write": 6533,
+ "output": 260,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-03-02T08:59:59+09:00",
+  "source_text": "Submit complete initial forecasts by the first lock date on March 1, 2027 at 23:59:59 UTC to be eligible for overall prizes.",
+  "note": "This is the first lock date, required for overall prizes; teams that join later are eligible for round prizes only."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-03-02T08:59:59+09:00\", \"source_text\": \"Submit complete initial forecasts by the first lock date on March 1, 2027 at 23:59:59 UTC to be eligible for overall prizes.\", \"note\": \"This is the first lock date, required for overall prizes; teams that join later are eligible for round prizes only.\"}",
+ "log": [
+  {
+   "t": 2.28,
+   "kind": "chat",
+   "secs": 2.28,
+   "ttft": 1.74,
+   "input": 1896,
+   "cache_read": 1509,
+   "cache_write": 385,
+   "output": 106,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01HNgSQFDMSst7v9rRYVC4wN",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "max_length": 20000
+     }
+    }
+   ]
+  },
+  {
+   "t": 4.33,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+    "max_length": 20000
+   },
+   "secs": 2.052,
+   "chars": 18664,
+   "error": null,
+   "head": "Contents of https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/:\n# AI \\& Social Science Prediction League\n\n## Overview\n\nDecades of social science RCTs have generated a large body of rigorous impact estimates. By carefully isolating cause and effect, they offer insight in …[18364 more chars]"
+  },
+  {
+   "t": 6.1,
+   "kind": "chat",
+   "secs": 1.77,
+   "ttft": 1.76,
+   "input": 8044,
+   "cache_read": 1894,
+   "cache_write": 6148,
+   "output": 154,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-03-02T08:59:59+09:00\", \"source_text\": \"Submit complete initial forecasts by the first lock date on March 1, 2027 at 23:59:59 UTC to be eligible for overall prizes.\", \"note\": \"This is the first lock date, required for overall prizes; teams that join later are eligible for round prizes only.\"}"
+    }
+   ]
+  }
+ ]
+}

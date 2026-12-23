@@ -1,0 +1,10 @@
+[
+ {"id":"h-redis","status":"exact","local":"2025-08-10T23:59:00","offset":"-07:00","quote":"August 10, 2025 at 11:59 PM PDT"},
+ {"id":"h-github-jan","status":"exact","local":"2026-02-15T23:59:00","offset":"-08:00","quote":"February 15, 2026 at 11:59 PM PST"},
+ {"id":"h-hacktober-w1","status":"exact","local":"2026-10-11T23:59:00","offset":"-07:00","quote":"October 11, 2026 at 11:59 PM PDT"},
+ {"id":"h-frontend-feb","status":"exact","local":"2025-02-23T23:59:00","offset":"-07:00","also_offset":"-08:00","quote":"February 23, 2025 at 11:59 PM PDT","why":"PDT in February again. Both readings are accepted."},
+ {"id":"h-mux","status":"exact","local":"2026-01-04T23:59:00","offset":"-08:00","quote":"January 4, 2026 at 11:59 PM PST"},
+ {"id":"h-wecoded","status":"exact","local":"2026-04-05T23:59:00","offset":"-07:00","quote":"April 05, 2026 at 11:59 PM PDT"},
+ {"id":"h-nlnet","status":"exact","local":"2027-01-03T12:00:00","offset":"+01:00","quote":"12:00 CET (noon)"},
+ {"id":"h-itch-1bit-19","status":"zone_missing","quote":"to 2027-05-03 17:00:00","why":"A clock time with no zone named."}
+]

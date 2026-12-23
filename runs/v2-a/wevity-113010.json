@@ -1,0 +1,82 @@
+{
+ "page": "wevity-113010",
+ "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010",
+ "version": "v2",
+ "run": "v2-a",
+ "trace_id": "fcfed99baeee4b9ea690be208e30d179",
+ "correct": true,
+ "detail": "date ok",
+ "seconds": 6.9,
+ "sdk_cost_usd": 0.013414,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 3636,
+ "cache_read": 2777,
+ "cache_write": 855,
+ "output": 290,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "date_only",
+  "submit_by": "2027-01-20",
+  "zone": null,
+  "utc_offset": null,
+  "register_by": null,
+  "source_text": "2026-12-21 ~ 2027-01-20 D-28",
+  "note": "The page lists the reception period (접수기간) as ending on 2027-01-20, with no clock time or zone.",
+  "quote_on_page": true,
+  "deadline_kst": null,
+  "warnings": []
+ },
+ "reply": "{\"status\": \"date_only\", \"submit_by\": \"2027-01-20\", \"zone\": null, \"utc_offset\": null, \"register_by\": null, \"source_text\": \"2026-12-21 ~ 2027-01-20 D-28\", \"note\": \"The page lists the reception period (접수기간) as ending on 2027-01-20, with no clock time or zone.\"}",
+ "log": [
+  {
+   "t": 3.73,
+   "kind": "chat",
+   "secs": 3.73,
+   "ttft": 3.29,
+   "input": 1737,
+   "cache_read": 1042,
+   "cache_write": 693,
+   "output": 93,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01Kvxwqzug31sHwybXuWvukU",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010"
+     }
+    }
+   ]
+  },
+  {
+   "t": 3.79,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=113010"
+   },
+   "secs": 0.044,
+   "chars": 129,
+   "error": null,
+   "head": "218 lines on the page, 1 mention a date or a zone, 1 shown with the line before each:\n173: 접수기간\n174: 2026-12-21 ~ 2027-01-20 D-28"
+  },
+  {
+   "t": 6.06,
+   "kind": "chat",
+   "secs": 2.27,
+   "ttft": 1.24,
+   "input": 1899,
+   "cache_read": 1735,
+   "cache_write": 162,
+   "output": 197,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"date_only\", \"submit_by\": \"2027-01-20\", \"zone\": null, \"utc_offset\": null, \"register_by\": null, \"source_text\": \"2026-12-21 ~ 2027-01-20 D-28\", \"note\": \"The page lists the reception period (접수기간) as ending on 2027-01-20, with no clock time or zone.\"}"
+    }
+   ]
+  }
+ ]
+}

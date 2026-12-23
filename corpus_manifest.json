@@ -158,5 +158,69 @@
   "bytes": 48829,
   "sha256": "38f767a0ecb7eaafd18944ad7121acede54445848689de81d7cd65707b5958dd",
   "fetched_utc": "2026-12-23T09:51:46Z"
+ },
+ {
+  "id": "h-redis",
+  "url": "https://dev.to/challenges/redis-2025-07-23",
+  "status": 200,
+  "bytes": 97306,
+  "sha256": "e1af34f1e4e05a52cddcbcab653ce32e18c796ca1b492c4a2499347c947e229e",
+  "fetched_utc": "2026-12-23T10:16:41Z"
+ },
+ {
+  "id": "h-github-jan",
+  "url": "https://dev.to/challenges/github-2026-01-21",
+  "status": 200,
+  "bytes": 95167,
+  "sha256": "99adaee784dd3901c2b6da64159a0c5f75413abc0817436bdc020d1f1e831ad4",
+  "fetched_utc": "2026-12-23T10:16:42Z"
+ },
+ {
+  "id": "h-hacktober-w1",
+  "url": "https://dev.to/challenges/hacktoberfest-week1-2026-10-05",
+  "status": 200,
+  "bytes": 378654,
+  "sha256": "8c317281cfdf9937423305818e04c0d29c55e3c181277e3313d1ab615cb7bc80",
+  "fetched_utc": "2026-12-23T10:16:43Z"
+ },
+ {
+  "id": "h-frontend-feb",
+  "url": "https://dev.to/challenges/frontend-2025-02-12",
+  "status": 200,
+  "bytes": 96880,
+  "sha256": "010e5a10fb0031ff09aa608116c85045f3c14b4697c30dcc0e05f3063c15fa6c",
+  "fetched_utc": "2026-12-23T10:16:44Z"
+ },
+ {
+  "id": "h-mux",
+  "url": "https://dev.to/challenges/mux-2025-12-03",
+  "status": 200,
+  "bytes": 99021,
+  "sha256": "9f38e171001ac7c61cd5b241bf8daf631e9e59f3992afeec286006bf5cf9cfbd",
+  "fetched_utc": "2026-12-23T10:16:45Z"
+ },
+ {
+  "id": "h-wecoded",
+  "url": "https://dev.to/challenges/wecoded-2026",
+  "status": 200,
+  "bytes": 94646,
+  "sha256": "4b5a7a2a92edc58b958711f18c95906d33fa66146eb469a1268107ee524b03ff",
+  "fetched_utc": "2026-12-23T10:16:46Z"
+ },
+ {
+  "id": "h-nlnet",
+  "url": "https://nlnet.nl/propose/",
+  "status": 200,
+  "bytes": 45335,
+  "sha256": "f4c111e6980bf5716a2ba4b717239f7829c999bdd714dab35d0dfa95200c4f52",
+  "fetched_utc": "2026-12-23T10:16:48Z"
+ },
+ {
+  "id": "h-itch-1bit-19",
+  "url": "https://itch.io/jam/1-bit-jam-19",
+  "status": 200,
+  "bytes": 17353,
+  "sha256": "5e6acaa840c3239182f3e74b57de4daa423b8fb2f57bc20724864db5ede7e1d4",
+  "fetched_utc": "2026-12-23T10:16:49Z"
  }
 ]

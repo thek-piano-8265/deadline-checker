@@ -1,0 +1,117 @@
+{
+ "page": "h-itch-1bit-19",
+ "url": "https://itch.io/jam/1-bit-jam-19",
+ "version": "v2",
+ "run": "h-v2",
+ "trace_id": "c815fe7e7cd8403cbf4ed24a53805adb",
+ "correct": true,
+ "detail": "status ok",
+ "seconds": 11.0,
+ "sdk_cost_usd": 0.0227522,
+ "sdk_error": false,
+ "calls": 3,
+ "input": 6518,
+ "cache_read": 4626,
+ "cache_write": 1886,
+ "output": 329,
+ "tools": 2,
+ "tool_errors": 0,
+ "undelivered": 0,
+ "answer": {
+  "status": "zone_missing",
+  "submit_by": "2027-05-03T17:00:00",
+  "zone": null,
+  "utc_offset": null,
+  "register_by": null,
+  "source_text": "Submissions open from 2027-04-26 17:00:00 to 2027-05-03 17:00:00",
+  "note": "The page gives a closing date and clock time but states no time zone.",
+  "quote_on_page": true,
+  "deadline_kst": null,
+  "warnings": []
+ },
+ "reply": "{\"status\": \"zone_missing\", \"submit_by\": \"2027-05-03T17:00:00\", \"zone\": null, \"utc_offset\": null, \"register_by\": null, \"source_text\": \"Submissions open from 2027-04-26 17:00:00 to 2027-05-03 17:00:00\", \"note\": \"The page gives a closing date and clock time but states no time zone.\"}",
+ "log": [
+  {
+   "t": 6.19,
+   "kind": "chat",
+   "secs": 6.19,
+   "ttft": 5.89,
+   "input": 1719,
+   "cache_read": 1042,
+   "cache_write": 675,
+   "output": 72,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01Eeq4WSdqReQ4CZARvaYj6E",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://itch.io/jam/1-bit-jam-19"
+     }
+    }
+   ]
+  },
+  {
+   "t": 6.22,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://itch.io/jam/1-bit-jam-19"
+   },
+   "secs": 0.013,
+   "chars": 167,
+   "error": null,
+   "head": "59 lines on the page, 1 mention a date or a zone, 1 shown with the line before each:\n15: Community\n16: Submissions open from 2027-04-26 17:00:00 to 2027-05-03 17:00:00",
+   "delivered": 167
+  },
+  {
+   "t": 8.3,
+   "kind": "chat",
+   "secs": 2.08,
+   "ttft": 1.53,
+   "input": 1869,
+   "cache_read": 1717,
+   "cache_write": 150,
+   "output": 137,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_014Ui8oqJySNPZ5hPrAUMCUe",
+     "name": "mcp__web__read_page",
+     "arguments": {
+      "url": "https://itch.io/jam/1-bit-jam-19"
+     }
+    }
+   ]
+  },
+  {
+   "t": 8.32,
+   "kind": "tool",
+   "name": "read_page",
+   "args": {
+    "url": "https://itch.io/jam/1-bit-jam-19"
+   },
+   "secs": 0.0,
+   "chars": 2668,
+   "error": null,
+   "head": "Part 1 of 1\nSkip to main content\nitch.io\nBrowse GamesGame JamsUpload GameWinter Sale 2026Developer LogsCommunity\nLog inRegister\nOn Sale: GamesAssetsToolsTabletopComics\nIndie game storeFree gamesFun gamesHorror games\nGame developmentAssetsComics\nSalesBundles\nJobs\nTagsGame Engines\n1-BIT JAM 19 + Prize …[2368 more chars]",
+   "delivered": 2668
+  },
+  {
+   "t": 10.06,
+   "kind": "chat",
+   "secs": 1.73,
+   "ttft": 1.72,
+   "input": 2930,
+   "cache_read": 1867,
+   "cache_write": 1061,
+   "output": 120,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"zone_missing\", \"submit_by\": \"2027-05-03T17:00:00\", \"zone\": null, \"utc_offset\": null, \"register_by\": null, \"source_text\": \"Submissions open from 2027-04-26 17:00:00 to 2027-05-03 17:00:00\", \"note\": \"The page gives a closing date and clock time but states no time zone.\"}"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "page": "h-nlnet",
+ "url": "https://nlnet.nl/propose/",
+ "version": "v2",
+ "run": "h-v2",
+ "trace_id": "46aa42da8cfa48d1828cfdf20e1cffa3",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 9.7,
+ "sdk_cost_usd": 0.0126311,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 3734,
+ "cache_read": 2751,
+ "cache_write": 979,
+ "output": 205,
+ "tools": 1,
+ "tool_errors": 0,
+ "undelivered": 0,
+ "answer": {
+  "status": "exact",
+  "submit_by": "2027-01-03T12:00:00",
+  "zone": "CET",
+  "utc_offset": "+01:00",
+  "register_by": null,
+  "source_text": "Next deadline: January 3rd 2027 12:00 CET (noon)",
+  "note": "The page states the next proposal deadline as noon CET on January 3, 2027, and the lines checked show no separate sign-up cutoff.",
+  "quote_on_page": true,
+  "deadline_kst": "2027-01-03T20:00:00+09:00",
+  "warnings": []
+ },
+ "reply": "{\"status\": \"exact\", \"submit_by\": \"2027-01-03T12:00:00\", \"zone\": \"CET\", \"utc_offset\": \"+01:00\", \"register_by\": null, \"source_text\": \"Next deadline: January 3rd 2027 12:00 CET (noon)\", \"note\": \"The page states the next proposal deadline as noon CET on January 3, 2027, and the lines checked show no separate sign-up cutoff.\"}",
+ "log": [
+  {
+   "t": 6.4,
+   "kind": "chat",
+   "secs": 6.4,
+   "ttft": 6.0,
+   "input": 1711,
+   "cache_read": 1042,
+   "cache_write": 667,
+   "output": 66,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01LyEPxbm5iWWcruftEXqLNJ",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://nlnet.nl/propose/"
+     }
+    }
+   ]
+  },
+  {
+   "t": 6.56,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://nlnet.nl/propose/"
+   },
+   "secs": 0.117,
+   "chars": 538,
+   "error": null,
+   "head": "425 lines on the page, 7 mention a date or a zone, 7 shown with the line before each:\n0: To main content\n1: Submit your proposals. Next deadline January 3, 2027\n37: Apply for a grant\n38: Next deadline: January 3rd 2027 12:00 CET (noon)\n373: Events\n374: 2027-02-24 - Office hour: Ask us Anything\n375:  …[238 more chars]",
+   "delivered": 538
+  },
+  {
+   "t": 8.5,
+   "kind": "chat",
+   "secs": 1.94,
+   "ttft": 1.93,
+   "input": 2023,
+   "cache_read": 1709,
+   "cache_write": 312,
+   "output": 139,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"submit_by\": \"2027-01-03T12:00:00\", \"zone\": \"CET\", \"utc_offset\": \"+01:00\", \"register_by\": null, \"source_text\": \"Next deadline: January 3rd 2027 12:00 CET (noon)\", \"note\": \"The page states the next proposal deadline as noon CET on January 3, 2027, and the lines checked show no separate sign-up cutoff.\"}"
+    }
+   ]
+  }
+ ]
+}

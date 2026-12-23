@@ -1,0 +1,84 @@
+{
+ "page": "h-wecoded",
+ "url": "https://dev.to/challenges/wecoded-2026",
+ "version": "v2",
+ "run": "h-v2",
+ "trace_id": "a8b4c77cae4e472d94dc43857a499ece",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 8.1,
+ "sdk_cost_usd": 0.012506,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 3740,
+ "cache_read": 2758,
+ "cache_write": 978,
+ "output": 199,
+ "tools": 1,
+ "tool_errors": 0,
+ "undelivered": 0,
+ "answer": {
+  "status": "exact",
+  "submit_by": "2026-04-05T23:59:00",
+  "zone": "PDT",
+  "utc_offset": "-07:00",
+  "register_by": null,
+  "source_text": "Contest entry period ends April 05, 2026 at 11:59 PM PDT.",
+  "note": "The rules line gives the exact time, and it matches the listed due date of April 05, 2026.",
+  "quote_on_page": true,
+  "deadline_kst": "2026-04-06T15:59:00+09:00",
+  "warnings": []
+ },
+ "reply": "{\"status\": \"exact\", \"submit_by\": \"2026-04-05T23:59:00\", \"zone\": \"PDT\", \"utc_offset\": \"-07:00\", \"register_by\": null, \"source_text\": \"Contest entry period ends April 05, 2026 at 11:59 PM PDT.\", \"note\": \"The rules line gives the exact time, and it matches the listed due date of April 05, 2026.\"}",
+ "log": [
+  {
+   "t": 5.0,
+   "kind": "chat",
+   "secs": 5.0,
+   "ttft": 4.67,
+   "input": 1718,
+   "cache_read": 1042,
+   "cache_write": 674,
+   "output": 71,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_012NWHAucwmbtMGycJKueGWL",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://dev.to/challenges/wecoded-2026"
+     }
+    }
+   ]
+  },
+  {
+   "t": 5.31,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://dev.to/challenges/wecoded-2026"
+   },
+   "secs": 0.284,
+   "chars": 545,
+   "error": null,
+   "head": "122 lines on the page, 4 mention a date or a zone, 4 shown with the line before each:\n24: Contest start:\n25: March 06, 2026\n26: Submissions due:\n27: April 05, 2026\n28: Winners announced:\n29: April 16, 2026\n98: 2026 WeCoded Challenge Rules\n99: …NO PURCHASE NECESSARY. Open only to 18+. Contest entry p …[245 more chars]",
+   "delivered": 545
+  },
+  {
+   "t": 7.02,
+   "kind": "chat",
+   "secs": 1.71,
+   "ttft": 1.7,
+   "input": 2022,
+   "cache_read": 1716,
+   "cache_write": 304,
+   "output": 128,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"submit_by\": \"2026-04-05T23:59:00\", \"zone\": \"PDT\", \"utc_offset\": \"-07:00\", \"register_by\": null, \"source_text\": \"Contest entry period ends April 05, 2026 at 11:59 PM PDT.\", \"note\": \"The rules line gives the exact time, and it matches the listed due date of April 05, 2026.\"}"
+    }
+   ]
+  }
+ ]
+}

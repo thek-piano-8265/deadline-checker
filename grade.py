@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).parent
 KST = timezone(timedelta(hours=9))
-LABELS = {l["id"]: l for l in json.loads((ROOT / "labels.json").read_text("utf-8"))}
+LABELS = {l["id"]: l for l in [x for f in ("labels.json", "heldout_labels.json") for x in json.loads((ROOT / f).read_text("utf-8"))]}
 
 def accepted_kst(label):
     offs = [label["offset"]] + ([label["also_offset"]] if "also_offset" in label else [])

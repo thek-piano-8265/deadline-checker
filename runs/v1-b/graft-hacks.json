@@ -1,0 +1,76 @@
+{
+ "page": "graft-hacks",
+ "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+ "version": "v1",
+ "run": "v1-b",
+ "trace_id": "f5ab435c946f4700a20058f9ec92b3e7",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 13.1,
+ "sdk_cost_usd": 0.028038399999999998,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 5826,
+ "cache_read": 3396,
+ "cache_write": 2426,
+ "output": 390,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-02-01T03:29:00+09:00",
+  "source_text": "submit your project by 31 January 2027, 11:59 PM IST.",
+  "note": "Project submission deadline, reading IST as India Standard Time; entrants must also register by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST)."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T03:29:00+09:00\", \"source_text\": \"submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"Project submission deadline, reading IST as India Standard Time; entrants must also register by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST).\"}",
+ "log": [
+  {
+   "t": 2.74,
+   "kind": "chat",
+   "secs": 2.74,
+   "ttft": 2.39,
+   "input": 1893,
+   "cache_read": 1505,
+   "cache_write": 386,
+   "output": 78,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01KGxHH6W1RSJK1tiYYtqzz6",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks"
+     }
+    }
+   ]
+  },
+  {
+   "t": 9.16,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks"
+   },
+   "secs": 6.403,
+   "chars": 5169,
+   "error": null,
+   "head": "Contents of https://spaces.geekroom.co.in/hackathons/graft-hacks:\n# Graft Hacks: Online Global Hackathon, Jan 15 - Feb 27 \\| Spaces\n\n[Events](/hackathons)Graft Hacks\n\nGeek Room×graftcode\n\nRegistrations open/Global hackathon/Jan 15, 2027 – Feb 27, 2027\n\nStop wiring code.Start building ideas\n\nA global …[4869 more chars]"
+  },
+  {
+   "t": 12.3,
+   "kind": "chat",
+   "secs": 3.14,
+   "ttft": 1.19,
+   "input": 3933,
+   "cache_read": 1891,
+   "cache_write": 2040,
+   "output": 312,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T03:29:00+09:00\", \"source_text\": \"submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"Project submission deadline, reading IST as India Standard Time; entrants must also register by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST).\"}"
+    }
+   ]
+  }
+ ]
+}

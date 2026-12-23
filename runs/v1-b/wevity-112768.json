@@ -1,0 +1,76 @@
+{
+ "page": "wevity-112768",
+ "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+ "version": "v1",
+ "run": "v1-b",
+ "trace_id": "f946f4c4a966426fad59e9cbb077217d",
+ "correct": true,
+ "detail": "date ok",
+ "seconds": 11.4,
+ "sdk_cost_usd": 0.0174039,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 4944,
+ "cache_read": 3424,
+ "cache_write": 1516,
+ "output": 222,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "date_only",
+  "deadline_kst": null,
+  "source_text": "2026-12-08 ~ 2027-01-04 D-12",
+  "note": "The reception period ends on 2027-01-04, and the page gives no clock time."
+ },
+ "reply": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"2026-12-08 ~ 2027-01-04 D-12\", \"note\": \"The reception period ends on 2027-01-04, and the page gives no clock time.\"}",
+ "log": [
+  {
+   "t": 3.52,
+   "kind": "chat",
+   "secs": 3.52,
+   "ttft": 3.1,
+   "input": 1907,
+   "cache_read": 1519,
+   "cache_write": 386,
+   "output": 92,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01B13qS6R1zqakD3B96cPRzg",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768"
+     }
+    }
+   ]
+  },
+  {
+   "t": 8.66,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768"
+   },
+   "secs": 5.125,
+   "chars": 1254,
+   "error": null,
+   "head": "Contents of https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768:\n# 가지고 있던 원고, 복붙했더니 내 책이 나왔다!\n\n메일보내기\n\n이메일\n\n@\n\n###### 가지고 있던 원고, 복붙했더니 내 책이 나왔다!\n\n조회수 : 111,513\n\n![가지고 있던 원고, 복붙했더니 내 책이 나왔다!](/upload/contest/20261208001532_f6ddc42c.jpg)\n\n* 분야\n  기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음 …[954 more chars]"
+  },
+  {
+   "t": 10.49,
+   "kind": "chat",
+   "secs": 1.83,
+   "ttft": 1.31,
+   "input": 3037,
+   "cache_read": 1905,
+   "cache_write": 1130,
+   "output": 130,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"2026-12-08 ~ 2027-01-04 D-12\", \"note\": \"The reception period ends on 2027-01-04, and the page gives no clock time.\"}"
+    }
+   ]
+  }
+ ]
+}

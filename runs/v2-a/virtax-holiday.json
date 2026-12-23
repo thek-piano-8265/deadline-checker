@@ -1,0 +1,82 @@
+{
+ "page": "virtax-holiday",
+ "url": "https://virtax.dev/hackathon/",
+ "version": "v2",
+ "run": "v2-a",
+ "trace_id": "cce6a8bf9702490dac28f9e835feadca",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 5.1,
+ "sdk_cost_usd": 0.013656100000000001,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 3904,
+ "cache_read": 2753,
+ "cache_write": 1147,
+ "output": 189,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "submit_by": "2027-01-02T23:59:00",
+  "zone": "CET",
+  "utc_offset": "+01:00",
+  "register_by": null,
+  "source_text": "Submissions close on 2 January 2027 at 23:59 CET.",
+  "note": "Registration is open until the same moment, so there is no separate earlier sign-up cutoff.",
+  "quote_on_page": true,
+  "deadline_kst": "2027-01-03T07:59:00+09:00",
+  "warnings": []
+ },
+ "reply": "{\"status\": \"exact\", \"submit_by\": \"2027-01-02T23:59:00\", \"zone\": \"CET\", \"utc_offset\": \"+01:00\", \"register_by\": null, \"source_text\": \"Submissions close on 2 January 2027 at 23:59 CET.\", \"note\": \"Registration is open until the same moment, so there is no separate earlier sign-up cutoff.\"}",
+ "log": [
+  {
+   "t": 2.56,
+   "kind": "chat",
+   "secs": 2.56,
+   "ttft": 2.27,
+   "input": 1713,
+   "cache_read": 1042,
+   "cache_write": 669,
+   "output": 67,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01TU89LF43jQbRtHuwAVK4BL",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://virtax.dev/hackathon/"
+     }
+    }
+   ]
+  },
+  {
+   "t": 2.64,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://virtax.dev/hackathon/"
+   },
+   "secs": 0.075,
+   "chars": 1039,
+   "error": null,
+   "head": "98 lines on the page, 7 mention a date or a zone, 7 shown with the line before each:\n0: Holiday hackathonWin $15k, until 2 January →\n4: Hackathon: win $15k\n5: Build on top of virtax, with $15k in prize money. This online hackathon runs from 21 December to 2 January. Enter alone, or in a team of up t …[739 more chars]"
+  },
+  {
+   "t": 4.24,
+   "kind": "chat",
+   "secs": 1.6,
+   "ttft": 1.59,
+   "input": 2191,
+   "cache_read": 1711,
+   "cache_write": 478,
+   "output": 122,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"submit_by\": \"2027-01-02T23:59:00\", \"zone\": \"CET\", \"utc_offset\": \"+01:00\", \"register_by\": null, \"source_text\": \"Submissions close on 2 January 2027 at 23:59 CET.\", \"note\": \"Registration is open until the same moment, so there is no separate earlier sign-up cutoff.\"}"
+    }
+   ]
+  }
+ ]
+}

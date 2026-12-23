@@ -1,0 +1,7 @@
+claude-agent-sdk==0.2.204
+sentry-sdk==3.1.0
+mcp-server-fetch==2026.12.18
+mcp-server-time==2026.12.18
+beautifulsoup4
+httpx
+tzdata

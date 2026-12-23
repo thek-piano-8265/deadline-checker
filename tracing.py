@@ -33,8 +33,8 @@ class Tracer:
         self.model, self.system, self.tools = model, system, tools
         self.history = [{"role": "user", "parts": [{"type": "text", "content": prompt}]}]
         self.common = {"gen_ai.agent.name": AGENT, "gen_ai.provider.name": "anthropic", **attrs}
-        self.totals = dict(calls=0, input=0, cache_read=0, cache_write=0, output=0, tools=0, tool_errors=0)
-        self.log, self.chat, self.t0 = [], None, time.time()
+        self.totals = dict(calls=0, input=0, cache_read=0, cache_write=0, output=0, tools=0, tool_errors=0, undelivered=0)
+        self.log, self.pending, self.asked, self.chat, self.t0 = [], [], {}, None, time.time()
         sentry_sdk.traces.new_trace()
         sentry_sdk.ai.set_conversation_id(conversation)
         self.root = sentry_sdk.start_span(name=f"invoke_agent {AGENT}", parent_span=None, attributes={
@@ -89,6 +89,7 @@ class Tracer:
             if b["type"] == "tool_use":
                 try: a = json.loads(b["text"] or "{}")
                 except ValueError: a = b["text"]
+                self.asked[b["id"]] = (b["name"].split("__")[-1], a)
                 parts.append({"type": "tool_call", "id": b["id"], "name": b["name"], "arguments": a})
         msg = {"role": "assistant", "parts": parts}
         for k, v in {"gen_ai.usage.input_tokens": inp, "gen_ai.usage.output_tokens": out,
@@ -118,14 +119,33 @@ class Tracer:
             text, err = str(e), type(e).__name__
             span.status = "error"; span.set_attribute("error.type", err); span.set_attribute("sentry.status.message", _clip(text, 300))
         span.set_attribute("gen_ai.tool.call.result", _clip(text)); span.set_attribute("tool.result_chars", len(text))
-        span.end()
+        rec = dict(t=self._t(), kind="tool", name=name, args=args, secs=round(time.time() - t, 3), chars=len(text), error=err, head=_clip(text, 300))
+        self.pending.append((span, text, time.time(), rec))   # ended in delivered(), with the real end time
         self.totals["tools"] += 1; self.totals["tool_errors"] += err is not None
         self.history.append({"role": "tool", "parts": [{"type": "tool_call_response", "name": name, "content": _clip(text)}]})
-        self.log.append(dict(t=self._t(), kind="tool", name=name, args=args, secs=round(time.time() - t, 3), chars=len(text), error=err, head=_clip(text, 300)))
+        self.log.append(rec)
         self.ready_at = time.time()
         return text, err is not None
 
+    def delivered(self, call_id, text):
+        """Called with each tool result as the model received it.
+
+        A tool can succeed and still not reach the model: the harness swaps an
+        oversized result for a short preview. That is an error, so say so.
+        """
+        asked = self.asked.get(call_id)
+        for i, (span, sent, end, rec) in enumerate(self.pending):
+            if (rec["name"], rec["args"]) == asked:
+                self.pending.pop(i); rec["delivered"] = len(text)
+                span.set_attribute("tool.delivered_chars", len(text))
+                if len(text) < 0.9 * len(sent):
+                    rec["error"] = "ResultNotDelivered"; self.totals["undelivered"] += 1
+                    span.status = "error"; span.set_attribute("error.type", "ResultNotDelivered")
+                    span.set_attribute("sentry.status.message", f"tool returned {len(sent)} chars, the model received {len(text)}")
+                span.end(end); return
+
     def finish(self, output, **attrs):
+        for span, _, end, _ in self.pending: span.end(end)
         self.root.set_attribute("gen_ai.output.messages", json.dumps(
             [{"role": "assistant", "parts": [{"type": "text", "content": output}]}], ensure_ascii=False))
         for k, v in attrs.items(): self.root.set_attribute(k.replace("__", "."), v)

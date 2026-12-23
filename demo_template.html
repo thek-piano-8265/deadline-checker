@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deadline Checker: v1 and v2 on the same page</title>
+<style>
+:root{--bg:#fbfaf8;--fg:#1f1d1a;--dim:#6d675e;--line:#ddd7cd;--card:#fff;--model:#1f7a4d;--tool:#5b4bc4;--bad:#c0291f}
+@media(prefers-color-scheme:dark){:root{--bg:#171614;--fg:#ece8e1;--dim:#a19a8e;--line:#38342e;--card:#1f1d1a;--model:#5cc08d;--tool:#a395ff;--bad:#ff7a6e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:28px 20px 60px}h1{font-size:24px;line-height:1.25;margin:0 0 6px}p{margin:0 0 14px;max-width:75ch}
+.dim{color:var(--dim)}.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 11px;max-width:100%}button{cursor:pointer}
+button:focus-visible,select:focus-visible{outline:2px solid var(--tool);outline-offset:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}@media(max-width:820px){.cols{grid-template-columns:1fr}}
+section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}h2{font-size:16px;margin:0 0 8px}
+.tot{display:flex;gap:22px;margin-bottom:12px;font-variant-numeric:tabular-nums}.tot b{display:block;font-size:22px;line-height:1.2}
+ol{list-style:none;margin:0;padding:0;font:13px/1.45 ui-monospace,Consolas,monospace}li{padding:6px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+li[hidden]{display:none}.chat b{color:var(--model)}.tool b{color:var(--tool)}.lost b,.lost em{color:var(--bad)}em{font-style:normal}
+.ans{margin-top:12px;padding-top:12px;border-top:2px solid var(--line)}.ans[hidden]{display:none}.ans strong{font-size:17px}.warn{color:var(--bad)}
+</style></head><body><main>
+<h1>One question, two versions of the same agent</h1>
+<p>Each pair below is a recorded run on the same saved copy of a public contest page. The question is always “What is the submission deadline of this contest?” Pick a page and press Play. Step times are the recorded ones.</p>
+<div class="bar"><label for="p">Page</label><select id="p"></select><label for="sp">Speed</label><select id="sp"><option value="1">1×</option><option value="4" selected>4×</option><option value="12">12×</option></select><button id="go">Play</button><button id="all">Show all steps</button></div>
+<div class="cols"><section aria-label="v1"><h2>v1: reference fetch and time tools</h2><div id="v1"></div></section><section aria-label="v2"><h2>v2: after reading the traces</h2><div id="v2"></div></section></div>
+<p class="dim" style="margin-top:18px">This page replays log files. It does not call a model. The code, the logs and the answer key are in the repository.</p>
+</main><script>
+const D=/*DATA*/[],$=i=>document.getElementById(i),n=x=>x.toLocaleString('en-US'),esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+D.forEach((d,i)=>$('p').add(new Option(d.id+(d.held?' (held out)':''),i)));$('p').value=Math.max(0,D.findIndex(d=>d.id=='dev-hacktober-w4'));
+let timers=[];
+const row=l=>{if(l.k=='chat')return `<li class="chat"><b>model</b> read ${n(l.tin)} tokens, wrote ${n(l.out)} · ${l.s.toFixed(1)}s</li>`;
+ const a=Object.entries(l.a).map(([k,v])=>k+'='+v).join(', '),lost=l.e=='ResultNotDelivered',none=l.c==41;
+ const r=lost?`returned ${n(l.c)} characters, <em>the model received ${n(l.d)}</em>`:l.e?`<em>${esc(l.e)}</em>: page not in the saved set`:none?'<em>nothing there: past the end of the page</em>':`returned ${n(l.c)} characters`;
+ return `<li class="tool${lost||l.e||none?' lost':''}"><b>${l.n}</b>${a?' ('+esc(a)+')':''} ${r} · ${l.s.toFixed(1)}s</li>`};
+const kst=s=>s?s.slice(0,16).replace('T',' ')+' KST':'';
+function draw(side,r){const a=r.ans;$(side).innerHTML=`<div class="tot"><div><b class="tk">0</b>input tokens</div><div><b class="sc">0.0</b>seconds</div><div><b class="tc">0</b>tool calls</div></div><ol>${r.log.map(row).join('')}</ol>
+<div class="ans"><strong>${a.deadline_kst?kst(a.deadline_kst):esc(a.status||'no answer').replace('_',' ')}</strong> ${r.ok?'matches the answer key':'<span class="warn">does not match the answer key</span>'}${a.register_by?`<br>Sign up first, by ${esc(a.register_by.replace('T',' '))} (page time)`:''}<br><span class="dim">“${esc(a.source_text||'')}”</span>${(a.warnings||[]).map(w=>`<br><span class="warn">${esc(w)}</span>`).join('')}<br><span class="dim">run ${r.run}, trace ${r.trace.slice(0,12)}</span></div>`}
+function state(side,r,t){const li=$(side).querySelectorAll('li');let tk=0,tc=0;r.log.forEach((l,i)=>{const on=l.at+l.s<=t;li[i].hidden=!on;if(on){l.k=='chat'?tk+=l.tin:tc++}});const end=t>=r.s;$(side).querySelector('.ans').hidden=!end;$(side).querySelector('.tk').textContent=n(end?r.tin:tk);$(side).querySelector('.tc').textContent=tc;$(side).querySelector('.sc').textContent=Math.min(t,r.s).toFixed(1)}
+function show(play){cancelAnimationFrame(timers.pop());const d=D[$('p').value];draw('v1',d.v1);draw('v2',d.v2);if(!play){state('v1',d.v1,1e9);state('v2',d.v2,1e9);return}
+ const t0=performance.now(),k=+$('sp').value,max=Math.max(d.v1.s,d.v2.s);(function f(){const t=(performance.now()-t0)/1000*k;state('v1',d.v1,t);state('v2',d.v2,t);if(t<max+.2)timers=[requestAnimationFrame(f)]})()}
+$('go').onclick=()=>show(true);$('all').onclick=()=>show(false);$('p').onchange=()=>show(false);show(false);
+</script></body></html>

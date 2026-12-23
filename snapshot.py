@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).parent
 UA = "deadline-checker/0.1 (personal deadline reader)"
 
 def main():
-    pages = json.loads((ROOT / "pages.json").read_text("utf-8"))
+    pages = [p for f in ("pages.json", "heldout_pages.json") for p in json.loads((ROOT / f).read_text("utf-8"))]
     out = ROOT / "corpus"; out.mkdir(exist_ok=True)
     manifest = []
     with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=30) as c:

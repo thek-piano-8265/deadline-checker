@@ -1,0 +1,82 @@
+{
+ "page": "devpost-students",
+ "url": "https://students-in-ai-build-challenge.devpost.com/",
+ "version": "v2",
+ "run": "v2-a",
+ "trace_id": "ae421efbc9e74800b1ec548d9a4f98af",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 7.1,
+ "sdk_cost_usd": 0.0134693,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 3828,
+ "cache_read": 2758,
+ "cache_write": 1066,
+ "output": 212,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "submit_by": "2027-01-31T23:45:00",
+  "zone": "PST",
+  "utc_offset": "-08:00",
+  "register_by": null,
+  "source_text": "Submit by Sunday, January 31, 2027 at 11:45 PM PST. Late entries are not accepted.",
+  "note": "The page states the same deadline twice and shows no separate sign-up cutoff in its date lines.",
+  "quote_on_page": true,
+  "deadline_kst": "2027-02-01T16:45:00+09:00",
+  "warnings": []
+ },
+ "reply": "{\"status\": \"exact\", \"submit_by\": \"2027-01-31T23:45:00\", \"zone\": \"PST\", \"utc_offset\": \"-08:00\", \"register_by\": null, \"source_text\": \"Submit by Sunday, January 31, 2027 at 11:45 PM PST. Late entries are not accepted.\", \"note\": \"The page states the same deadline twice and shows no separate sign-up cutoff in its date lines.\"}",
+ "log": [
+  {
+   "t": 4.53,
+   "kind": "chat",
+   "secs": 4.53,
+   "ttft": 4.1,
+   "input": 1718,
+   "cache_read": 1042,
+   "cache_write": 674,
+   "output": 74,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01MwfavtFoMenh9313Wb5reU",
+     "name": "mcp__web__find_dates",
+     "arguments": {
+      "url": "https://students-in-ai-build-challenge.devpost.com/"
+     }
+    }
+   ]
+  },
+  {
+   "t": 4.59,
+   "kind": "tool",
+   "name": "find_dates",
+   "args": {
+    "url": "https://students-in-ai-build-challenge.devpost.com/"
+   },
+   "secs": 0.047,
+   "chars": 775,
+   "error": null,
+   "head": "241 lines on the page, 5 mention a date or a zone, 5 shown with the line before each:\n66: Students in AI Build Challenge\n67: Jan 9 – 31, 2027\n89: View schedule\n90: Jan 9 – 31, 2027\n115: Record a demo video of 3 minutes or less, explaining how it works in your own words.\n116: Submit on Devpost by Sun …[475 more chars]"
+  },
+  {
+   "t": 6.22,
+   "kind": "chat",
+   "secs": 1.63,
+   "ttft": 1.62,
+   "input": 2110,
+   "cache_read": 1716,
+   "cache_write": 392,
+   "output": 138,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"submit_by\": \"2027-01-31T23:45:00\", \"zone\": \"PST\", \"utc_offset\": \"-08:00\", \"register_by\": null, \"source_text\": \"Submit by Sunday, January 31, 2027 at 11:45 PM PST. Late entries are not accepted.\", \"note\": \"The page states the same deadline twice and shows no separate sign-up cutoff in its date lines.\"}"
+    }
+   ]
+  }
+ ]
+}

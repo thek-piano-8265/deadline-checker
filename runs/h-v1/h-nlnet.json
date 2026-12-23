@@ -1,0 +1,78 @@
+{
+ "page": "h-nlnet",
+ "url": "https://nlnet.nl/propose/",
+ "version": "v1",
+ "run": "h-v1",
+ "trace_id": "da852c9291e24809a25bcccefdec71a9",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 19.7,
+ "sdk_cost_usd": 0.0225425,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 5384,
+ "cache_read": 3088,
+ "cache_write": 2292,
+ "output": 172,
+ "tools": 1,
+ "tool_errors": 0,
+ "undelivered": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-01-03T20:00:00+09:00",
+  "source_text": "Next deadline: January 3rd 2027 12:00 CET (noon)",
+  "note": "12:00 CET (UTC+1) on 3 January 2027 is 20:00 KST the same day."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-03T20:00:00+09:00\", \"source_text\": \"Next deadline: January 3rd 2027 12:00 CET (noon)\", \"note\": \"12:00 CET (UTC+1) on 3 January 2027 is 20:00 KST the same day.\"}",
+ "log": [
+  {
+   "t": 4.41,
+   "kind": "chat",
+   "secs": 4.41,
+   "ttft": 4.02,
+   "input": 1880,
+   "cache_read": 1210,
+   "cache_write": 668,
+   "output": 65,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01SgJ3G5MX3U7nNaLASvEvUh",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://nlnet.nl/propose/"
+     }
+    }
+   ]
+  },
+  {
+   "t": 17.48,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://nlnet.nl/propose/"
+   },
+   "secs": 13.061,
+   "chars": 4716,
+   "error": null,
+   "head": "Contents of https://nlnet.nl/propose/:\n# Apply for a grant\n\n## Next deadline: January 3rd 2027 12:00 CET (noon)\n\nThrough this form you can request financial support for your project. NLnet runs several funds with different themes and eligibility requirements, so [learn more about our funding](/fundi …[4416 more chars]",
+   "delivered": 4716
+  },
+  {
+   "t": 18.82,
+   "kind": "chat",
+   "secs": 1.34,
+   "ttft": 1.31,
+   "input": 3504,
+   "cache_read": 1878,
+   "cache_write": 1624,
+   "output": 107,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-03T20:00:00+09:00\", \"source_text\": \"Next deadline: January 3rd 2027 12:00 CET (noon)\", \"note\": \"12:00 CET (UTC+1) on 3 January 2027 is 20:00 KST the same day.\"}"
+    }
+   ]
+  }
+ ]
+}

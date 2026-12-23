@@ -2,9 +2,10 @@
 
     python agent.py v1 fly-hackmas dev-sentry     # some pages
     python agent.py v1 --all                      # every page in pages.json
+    python agent.py v2 --heldout                  # pages picked after v2 was written
 """
 import asyncio, json, os, pathlib, re, sys, tempfile, time
-from claude_agent_sdk import (ClaudeAgentOptions, ResultMessage, StreamEvent, create_sdk_mcp_server, query, tool)
+from claude_agent_sdk import (ClaudeAgentOptions, ResultMessage, StreamEvent, ToolResultBlock, UserMessage, create_sdk_mcp_server, query, tool)
 import sentry_sdk
 import tracing
 from grade import grade
@@ -12,7 +13,9 @@ from versions import VERSIONS
 
 ROOT = pathlib.Path(__file__).parent
 MODEL = "claude-opus-5-6"
-PAGES = {p["id"]: p["url"] for p in json.loads((ROOT / "pages.json").read_text("utf-8"))}
+SETS = {s: {p["id"]: p["url"] for p in json.loads((ROOT / f).read_text("utf-8"))}
+        for s, f in (("--all", "pages.json"), ("--heldout", "heldout_pages.json"))}
+PAGES = SETS["--all"] | SETS["--heldout"]
 
 def parse(text):
     m = re.search(r"\{.*\}", text or "", re.S)
@@ -39,6 +42,10 @@ async def run_page(version, run_id, pid):
     try:
         async for m in query(prompt=prompt, options=opts):
             if isinstance(m, StreamEvent): tr.stream(m.event)
+            elif isinstance(m, UserMessage) and isinstance(m.content, list):
+                for b in m.content:
+                    if isinstance(b, ToolResultBlock):
+                        tr.delivered(b.tool_use_id, b.content if isinstance(b.content, str) else "".join(c.get("text", "") for c in b.content or []))
             elif isinstance(m, ResultMessage): res, out = m, m.result or ""
     except Exception as e:
         out = f"run failed: {type(e).__name__}"
@@ -55,7 +62,7 @@ async def run_page(version, run_id, pid):
                seconds=secs, sdk_cost_usd=cost, sdk_error=getattr(res, "is_error", True), **tr.totals, answer=ans, reply=out, log=tr.log)
     d = ROOT / "runs" / run_id; d.mkdir(parents=True, exist_ok=True)
     (d / f"{pid}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False), "utf-8")
-    print(f"{'OK ' if ok else 'BAD'} {pid:18} {secs:6}s calls={rec['calls']:2} tools={rec['tools']:2} err={rec['tool_errors']} "
+    print(f"{'OK ' if ok else 'BAD'} {pid:18} {secs:6}s calls={rec['calls']:2} tools={rec['tools']:2} err={rec['tool_errors']} lost={rec['undelivered']} "
           f"in={rec['input']:7} (cached {rec['cache_read']}) out={rec['output']:5} ${cost or 0:.4f} {detail}", flush=True)
     return rec
 
@@ -63,7 +70,7 @@ async def main():
     version, args = sys.argv[1], sys.argv[2:]
     run_id = os.environ.get("RUN_ID") or f"{version}-{time.strftime('%m%d%H%M')}"
     print("run", run_id, "| sentry:", tracing.init(f"deadline-checker@{version}"))
-    for pid in (list(PAGES) if "--all" in args else args):
+    for pid in (list(SETS[args[0]]) if args[0] in SETS else args):
         await run_page(version, run_id, pid)
 
 if __name__ == "__main__":
