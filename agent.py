@@ -27,7 +27,7 @@ async def run_page(version, run_id, pid):
                         {"app.version": version, "app.run": run_id, "page.id": pid})
     def wrap(d):
         async def handler(args):
-            text, err = tr.tool(d["name"], args, d["fn"])
+            text, err = await asyncio.to_thread(tr.tool, d["name"], args, d["fn"])
             return {"content": [{"type": "text", "text": text}], "is_error": err}
         return tool(d["name"], d["description"], d["input_schema"])(handler)
     server = create_sdk_mcp_server("web", tools=[wrap(d) for d in v.TOOLS])
@@ -44,9 +44,11 @@ async def run_page(version, run_id, pid):
         out = f"run failed: {type(e).__name__}"
         print(out, str(e)[:200])
     secs = round(time.time() - t0, 1)
-    ans = parse(out); ok, detail = grade(pid, ans)
+    ans = parse(out)
+    if hasattr(v, 'finalize'): ans = v.finalize(ans, url)
+    ok, detail = grade(pid, ans)
     cost = getattr(res, "total_cost_usd", None)
-    tr.finish(out, eval__correct=ok, eval__detail=detail, run__model_calls=tr.totals["calls"],
+    tr.finish(out, eval__correct=ok, eval__detail=detail, answer__warnings='; '.join((ans or {}).get('warnings') or []), run__model_calls=tr.totals["calls"],
               run__tool_calls=tr.totals["tools"], run__sdk_cost_usd=cost or 0.0)
     sentry_sdk.flush(5)
     rec = dict(page=pid, url=url, version=version, run=run_id, trace_id=tr.trace_id, correct=ok, detail=detail,

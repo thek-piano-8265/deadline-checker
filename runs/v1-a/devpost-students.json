@@ -1,0 +1,96 @@
+{
+ "page": "devpost-students",
+ "url": "https://students-in-ai-build-challenge.devpost.com/",
+ "version": "v1",
+ "run": "v1-a",
+ "trace_id": "c15092c1a741470fb304c6f6eaa031de",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 13.4,
+ "sdk_cost_usd": 0.0306207,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 5918,
+ "cache_read": 3095,
+ "cache_write": 2819,
+ "output": 365,
+ "tools": 2,
+ "tool_errors": 1,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-02-01T16:45:00+09:00",
+  "source_text": "Submit by **Sunday, January 31, 2027 at 11:45 PM PST**. Late entries are not accepted.",
+  "note": "11:45 PM PST (UTC-8) on January 31, 2027 is 4:45 PM KST on February 1, 2027."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T16:45:00+09:00\", \"source_text\": \"Submit by **Sunday, January 31, 2027 at 11:45 PM PST**. Late entries are not accepted.\", \"note\": \"11:45 PM PST (UTC-8) on January 31, 2027 is 4:45 PM KST on February 1, 2027.\"}",
+ "log": [
+  {
+   "t": 10.37,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://students-in-ai-build-challenge.devpost.com/"
+   },
+   "secs": 7.388,
+   "chars": 5168,
+   "error": null,
+   "head": "Contents of https://students-in-ai-build-challenge.devpost.com/:\n# Students in AI Build Challenge\n\n#### About the challenge\n\nThe **Students in AI Build Challenge**is an AI challenge for high school students worldwide. The theme for this challenge is **Build for Your Community.**Every school, neighbo …[4868 more chars]"
+  },
+  {
+   "t": 10.37,
+   "kind": "chat",
+   "secs": 10.37,
+   "ttft": 2.56,
+   "input": 1887,
+   "cache_read": 1210,
+   "cache_write": 675,
+   "output": 147,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01MkztjMoHuQvGkwKeogzWSe",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://students-in-ai-build-challenge.devpost.com/"
+     }
+    },
+    {
+     "type": "tool_call",
+     "id": "toolu_01Uw11MC15EQX9yHRCrfdVWx",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://students-in-ai-build-challenge.devpost.com/details/dates"
+     }
+    }
+   ]
+  },
+  {
+   "t": 10.41,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://students-in-ai-build-challenge.devpost.com/details/dates"
+   },
+   "secs": 0.0,
+   "chars": 105,
+   "error": "LookupError",
+   "head": "Failed to fetch https://students-in-ai-build-challenge.devpost.com/details/dates: not in the snapshot set"
+  },
+  {
+   "t": 12.5,
+   "kind": "chat",
+   "secs": 2.09,
+   "ttft": 1.09,
+   "input": 4031,
+   "cache_read": 1885,
+   "cache_write": 2144,
+   "output": 218,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T16:45:00+09:00\", \"source_text\": \"Submit by **Sunday, January 31, 2027 at 11:45 PM PST**. Late entries are not accepted.\", \"note\": \"11:45 PM PST (UTC-8) on January 31, 2027 is 4:45 PM KST on February 1, 2027.\"}"
+    }
+   ]
+  }
+ ]
+}

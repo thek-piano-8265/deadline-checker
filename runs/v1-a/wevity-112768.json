@@ -1,0 +1,108 @@
+{
+ "page": "wevity-112768",
+ "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768",
+ "version": "v1",
+ "run": "v1-a",
+ "trace_id": "dd8bf4a08936473eb6a371064e7c0ffd",
+ "correct": true,
+ "detail": "date ok",
+ "seconds": 15.7,
+ "sdk_cost_usd": 0.023567199999999996,
+ "sdk_error": false,
+ "calls": 3,
+ "input": 8130,
+ "cache_read": 6148,
+ "cache_write": 1976,
+ "output": 314,
+ "tools": 2,
+ "tool_errors": 1,
+ "answer": {
+  "status": "date_only",
+  "deadline_kst": null,
+  "source_text": "접수기간 2026-12-08 ~ 2027-01-04 D-12",
+  "note": "The Wevity listing gives a closing date of 2027-01-04 with no clock time, and the organizer's page (modupub.com) could not be fetched to check for one."
+ },
+ "reply": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"접수기간 2026-12-08 ~ 2027-01-04 D-12\", \"note\": \"The Wevity listing gives a closing date of 2027-01-04 with no clock time, and the organizer's page (modupub.com) could not be fetched to check for one.\"}",
+ "log": [
+  {
+   "t": 3.89,
+   "kind": "chat",
+   "secs": 3.89,
+   "ttft": 3.41,
+   "input": 1906,
+   "cache_read": 1210,
+   "cache_write": 694,
+   "output": 92,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01FGzLyDH54R6Q5dUN8mCuMb",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768"
+     }
+    }
+   ]
+  },
+  {
+   "t": 10.66,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768"
+   },
+   "secs": 6.753,
+   "chars": 1254,
+   "error": null,
+   "head": "Contents of https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix=112768:\n# 가지고 있던 원고, 복붙했더니 내 책이 나왔다!\n\n메일보내기\n\n이메일\n\n@\n\n###### 가지고 있던 원고, 복붙했더니 내 책이 나왔다!\n\n조회수 : 111,513\n\n![가지고 있던 원고, 복붙했더니 내 책이 나왔다!](/upload/contest/20261208001532_f6ddc42c.jpg)\n\n* 분야\n  기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음 …[954 more chars]"
+  },
+  {
+   "t": 12.77,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://modupub.com/c/awq9jb"
+   },
+   "secs": 0.0,
+   "chars": 69,
+   "error": "LookupError",
+   "head": "Failed to fetch https://modupub.com/c/awq9jb: not in the snapshot set"
+  },
+  {
+   "t": 12.77,
+   "kind": "chat",
+   "secs": 2.11,
+   "ttft": 2.0,
+   "input": 3036,
+   "cache_read": 1904,
+   "cache_write": 1130,
+   "output": 110,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_015dw5PaXdiLTnDXQXeugzxe",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://modupub.com/c/awq9jb"
+     }
+    }
+   ]
+  },
+  {
+   "t": 14.76,
+   "kind": "chat",
+   "secs": 1.99,
+   "ttft": 1.98,
+   "input": 3188,
+   "cache_read": 3034,
+   "cache_write": 152,
+   "output": 112,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"date_only\", \"deadline_kst\": null, \"source_text\": \"접수기간 2026-12-08 ~ 2027-01-04 D-12\", \"note\": \"The Wevity listing gives a closing date of 2027-01-04 with no clock time, and the organizer's page (modupub.com) could not be fetched to check for one.\"}"
+    }
+   ]
+  }
+ ]
+}

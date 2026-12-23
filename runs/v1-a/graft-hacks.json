@@ -1,0 +1,78 @@
+{
+ "page": "graft-hacks",
+ "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+ "version": "v1",
+ "run": "v1-a",
+ "trace_id": "22bcaf28c7e443ff8579c9e8ec82442f",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 22.2,
+ "sdk_cost_usd": 0.0339714,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 6315,
+ "cache_read": 3101,
+ "cache_write": 3210,
+ "output": 376,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-02-01T03:29:00+09:00",
+  "source_text": "The build phase starts the same day; submit your project by 31 January 2027, 11:59 PM IST.",
+  "note": "This is the project submission deadline; new entrants must also register first by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST)."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T03:29:00+09:00\", \"source_text\": \"The build phase starts the same day; submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"This is the project submission deadline; new entrants must also register first by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST).\"}",
+ "log": [
+  {
+   "t": 4.9,
+   "kind": "chat",
+   "secs": 4.9,
+   "ttft": 4.4,
+   "input": 1893,
+   "cache_read": 1210,
+   "cache_write": 681,
+   "output": 102,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01JuTJvBz7AReKj95cMSg73u",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+      "max_length": 20000
+     }
+    }
+   ]
+  },
+  {
+   "t": 18.54,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+    "max_length": 20000
+   },
+   "secs": 13.625,
+   "chars": 6281,
+   "error": null,
+   "head": "Contents of https://spaces.geekroom.co.in/hackathons/graft-hacks:\n# Graft Hacks: Online Global Hackathon, Jan 15 - Feb 27 \\| Spaces\n\n[Events](/hackathons)Graft Hacks\n\nGeek Room×graftcode\n\nRegistrations open/Global hackathon/Jan 15, 2027 – Feb 27, 2027\n\nStop wiring code.Start building ideas\n\nA global …[5981 more chars]"
+  },
+  {
+   "t": 21.29,
+   "kind": "chat",
+   "secs": 2.75,
+   "ttft": 1.29,
+   "input": 4422,
+   "cache_read": 1891,
+   "cache_write": 2529,
+   "output": 274,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-02-01T03:29:00+09:00\", \"source_text\": \"The build phase starts the same day; submit your project by 31 January 2027, 11:59 PM IST.\", \"note\": \"This is the project submission deadline; new entrants must also register first by 15 January 2027, 11:59 PM IST (2027-01-16 03:29 KST).\"}"
+    }
+   ]
+  }
+ ]
+}

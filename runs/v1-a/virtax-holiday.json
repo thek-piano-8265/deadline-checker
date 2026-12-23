@@ -1,0 +1,78 @@
+{
+ "page": "virtax-holiday",
+ "url": "https://virtax.dev/hackathon/",
+ "version": "v1",
+ "run": "v1-a",
+ "trace_id": "05f1ce1ee4804aeb8f6407a7b984b3ec",
+ "correct": true,
+ "detail": "off by 0 s",
+ "seconds": 28.6,
+ "sdk_cost_usd": 0.0255913,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 5611,
+ "cache_read": 3089,
+ "cache_write": 2518,
+ "output": 234,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-01-03T07:59:00+09:00",
+  "source_text": "Submissions close on 2 January 2027 at 23:59 CET.",
+  "note": "The deadline of 23:59 CET (UTC+1) is 07:59 KST the next day, and team registration closes at the same time."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-03T07:59:00+09:00\", \"source_text\": \"Submissions close on 2 January 2027 at 23:59 CET.\", \"note\": \"The deadline of 23:59 CET (UTC+1) is 07:59 KST the next day, and team registration closes at the same time.\"}",
+ "log": [
+  {
+   "t": 3.73,
+   "kind": "chat",
+   "secs": 3.73,
+   "ttft": 3.29,
+   "input": 1881,
+   "cache_read": 1210,
+   "cache_write": 669,
+   "output": 90,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_01K6ysPnNosYKYgFp2c8y1x9",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://virtax.dev/hackathon/",
+      "max_length": 20000
+     }
+    }
+   ]
+  },
+  {
+   "t": 25.87,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://virtax.dev/hackathon/",
+    "max_length": 20000
+   },
+   "secs": 22.13,
+   "chars": 4941,
+   "error": null,
+   "head": "Contents of https://virtax.dev/hackathon/:\n# virtax holiday hackathon: 21 December to 2 January\n\nDates\n:   21 Dec – 2 Jan\n\nPrize money\n:   $15k\n\nTeams\n:   1 to 4 people\n\nCommunity\n:   [Discord](https://discord.gg/ka46ermEUB)\n\nChallenge\n\n## Build something cool on virtax.\n\nBuild anything that runs on …[4641 more chars]"
+  },
+  {
+   "t": 27.73,
+   "kind": "chat",
+   "secs": 1.86,
+   "ttft": 1.85,
+   "input": 3730,
+   "cache_read": 1879,
+   "cache_write": 1849,
+   "output": 144,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-03T07:59:00+09:00\", \"source_text\": \"Submissions close on 2 January 2027 at 23:59 CET.\", \"note\": \"The deadline of 23:59 CET (UTC+1) is 07:59 KST the next day, and team registration closes at the same time.\"}"
+    }
+   ]
+  }
+ ]
+}

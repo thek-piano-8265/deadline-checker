@@ -1,0 +1,76 @@
+{
+ "page": "klaviyo-winter",
+ "url": "https://winter-hackathon.klaviyo.com/",
+ "version": "v1",
+ "run": "v1-a",
+ "trace_id": "3bd4e8787e38414d93abefba07e96086",
+ "correct": false,
+ "detail": "off by 1209600 s",
+ "seconds": 15.6,
+ "sdk_cost_usd": 0.0307585,
+ "sdk_error": false,
+ "calls": 2,
+ "input": 5313,
+ "cache_read": 3093,
+ "cache_write": 2216,
+ "output": 613,
+ "tools": 1,
+ "tool_errors": 0,
+ "answer": {
+  "status": "exact",
+  "deadline_kst": "2027-01-04T13:59:00+09:00",
+  "source_text": "By Jan 3, 2027 · 11:59 PM EST",
+  "note": "This is the sign-up deadline, which the page says entrants must meet to be eligible; the project submission itself is due Jan 17, 2027 11:59 PM EST (2027-01-18T13:59:00+09:00)."
+ },
+ "reply": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-04T13:59:00+09:00\", \"source_text\": \"By Jan 3, 2027 · 11:59 PM EST\", \"note\": \"This is the sign-up deadline, which the page says entrants must meet to be eligible; the project submission itself is due Jan 17, 2027 11:59 PM EST (2027-01-18T13:59:00+09:00).\"}",
+ "log": [
+  {
+   "t": 3.18,
+   "kind": "chat",
+   "secs": 3.18,
+   "ttft": 2.79,
+   "input": 1885,
+   "cache_read": 1210,
+   "cache_write": 673,
+   "output": 70,
+   "parts": [
+    {
+     "type": "tool_call",
+     "id": "toolu_0139QCwVLRg3xvvXse1gqoJG",
+     "name": "mcp__web__fetch",
+     "arguments": {
+      "url": "https://winter-hackathon.klaviyo.com/"
+     }
+    }
+   ]
+  },
+  {
+   "t": 9.84,
+   "kind": "tool",
+   "name": "fetch",
+   "args": {
+    "url": "https://winter-hackathon.klaviyo.com/"
+   },
+   "secs": 6.641,
+   "chars": 3559,
+   "error": null,
+   "head": "Contents of https://winter-hackathon.klaviyo.com/:\nKlaviyo Winter Hackathon 2027\n\nEarly careers · Virtual hackathon\n\n## You’re invited to the Winter 2027 Hackathon Challenge\n\nWe’re inviting Computer Science undergrads at US colleges and universities to build something real with Klaviyo over winter b …[3259 more chars]"
+  },
+  {
+   "t": 14.72,
+   "kind": "chat",
+   "secs": 4.89,
+   "ttft": 1.23,
+   "input": 3428,
+   "cache_read": 1883,
+   "cache_write": 1543,
+   "output": 543,
+   "parts": [
+    {
+     "type": "text",
+     "content": "{\"status\": \"exact\", \"deadline_kst\": \"2027-01-04T13:59:00+09:00\", \"source_text\": \"By Jan 3, 2027 · 11:59 PM EST\", \"note\": \"This is the sign-up deadline, which the page says entrants must meet to be eligible; the project submission itself is due Jan 17, 2027 11:59 PM EST (2027-01-18T13:59:00+09:00).\"}"
+    }
+   ]
+  }
+ ]
+}

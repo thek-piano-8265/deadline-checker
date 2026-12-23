@@ -1,0 +1,23 @@
+run v1-a | sentry: True
+OK  fly-hackmas          24.2s calls= 3 tools= 3 err=0 in=  11324 (cached 7423) out=  529 $0.0434 off by 0 s
+OK  sglang-hackathon     12.4s calls= 2 tools= 1 err=0 in=  10977 (cached 3407) out=  395 $0.0693 off by 0 s
+BAD klaviyo-winter       15.6s calls= 2 tools= 1 err=0 in=   5313 (cached 3093) out=  613 $0.0308 off by 1209600 s
+OK  virtax-holiday       28.6s calls= 2 tools= 1 err=0 in=   5611 (cached 3089) out=  234 $0.0256 off by 0 s
+OK  graft-hacks          22.2s calls= 2 tools= 1 err=0 in=   6315 (cached 3101) out=  376 $0.0340 off by 0 s
+OK  dev-openclaw         21.2s calls= 2 tools= 1 err=0 in=  10212 (cached 3098) out=  249 $0.0626 off by 0 s
+mcp-server-fetch: node.CMD did not finish within 30 s and was killed
+mcp-server-fetch: Readability.js was stopped; using the pure-Python extractor for this page. Start the server with --no-readability-js to never use it.
+OK  dev-presage          44.5s calls= 2 tools= 1 err=0 in=   7825 (cached 3093) out=  279 $0.0442 off by 0 s
+OK  dev-sentry           18.7s calls= 2 tools= 1 err=0 in=   7984 (cached 3386) out=  291 $0.0434 off by 0 s
+OK  dev-frontend-jul     12.4s calls= 2 tools= 1 err=0 in=   8676 (cached 3096) out=  264 $0.0507 off by 0 s
+OK  dev-newyear-2025     11.1s calls= 2 tools= 1 err=0 in=   6825 (cached 3090) out=  326 $0.0371 off by 0 s
+OK  dev-weekend-sep      12.9s calls= 2 tools= 1 err=0 in=   8045 (cached 3096) out=  231 $0.0450 off by 0 s
+OK  dev-algolia          12.6s calls= 2 tools= 1 err=0 in=   8623 (cached 3096) out=  259 $0.0501 off by 0 s
+OK  dev-hacktober-w4     58.2s calls= 7 tools= 8 err=0 in= 546173 (cached 397499) out= 1372 $1.2964 off by 0 s
+OK  drivendata-aissp     17.7s calls= 3 tools= 2 err=0 in=  13699 (cached 6676) out=  341 $0.0644 off by 0 s
+OK  itch-12-seconds      14.2s calls= 4 tools= 3 err=0 in=  38763 (cached 22461) out=  545 $0.1459 status ok
+OK  itch-4-page-comic    15.5s calls= 3 tools= 2 err=0 in=  17883 (cached 6900) out=  434 $0.0980 status ok
+OK  devpost-twilio       13.4s calls= 3 tools= 2 err=0 in=  19244 (cached 11587) out=  461 $0.0729 off by 0 s
+OK  devpost-students     13.4s calls= 2 tools= 2 err=1 in=   5918 (cached 3095) out=  365 $0.0306 off by 0 s
+OK  wevity-112768        15.7s calls= 3 tools= 2 err=1 in=   8130 (cached 6148) out=  314 $0.0236 date ok
+OK  wevity-113010        21.7s calls= 3 tools= 2 err=0 in=  28969 (cached 5641) out=  347 $0.1948 date ok
